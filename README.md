@@ -77,10 +77,6 @@ A web-based attendance calculator for tracking attendance percentages and calcul
 
 ---
 
-
-## 📊 GitHub Statistics
-
-
 ## 📊 GitHub Statistics
 
 <p align="center">
