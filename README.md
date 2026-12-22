@@ -77,13 +77,21 @@ A web-based attendance calculator for tracking attendance percentages and calcul
 
 ---
 
+
 ## 📊 GitHub Statistics
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=YOUR-USERNAME&show_icons=true&theme=tokyonight&hide_border=true)
+<p align="center">
+  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=Viraj-web-cyber&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" />
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR-USERNAME&layout=compact&theme=tokyonight&hide_border=true)
+  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Viraj-web-cyber&layout=compact&theme=tokyonight&hide_border=true" />
+</p>
 
----
+## 🔥 Contribution Streak
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=Viraj-web-cyber&theme=tokyonight&hide_border=true" />
+</p>
+
 
 ## 🤝 Connect With Me
 
