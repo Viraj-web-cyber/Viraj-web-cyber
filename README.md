@@ -53,32 +53,48 @@ I'm passionate about understanding how systems work, investigating digital evide
 
 ---
 
-## 🚀 Featured Projects
 
-<div align="center">
+<h2>🚀 Featured Projects</h2>
 
+<table>
+<tr>
+<td width="50%">
 <a href="https://github.com/Viraj-web-cyber/wireless-incident-terminal">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=Viraj-web-cyber&repo=wireless-incident-terminal&theme=tokyonight&hide_border=true" width="48%"/>
+<img src="YOUR_WIRELESS_PROJECT_IMAGE_URL" width="100%">
 </a>
+
+<h3>📡 Wireless Incident Terminal</h3>
+
+<p>Wireless security incident detection and classification using ESP32-S3, with timestamped forensic evidence and SHA-256 integrity verification.</p>
+
+<p>
+<img src="https://img.shields.io/badge/ESP32--S3-8B5CF6?style=flat-square">
+<img src="https://img.shields.io/badge/C++-blue?style=flat-square">
+<img src="https://img.shields.io/badge/IoT_Security-purple?style=flat-square">
+</p>
+
+<a href="https://github.com/Viraj-web-cyber/wireless-incident-terminal">View Repository ↗</a>
+</td>
+
+<td width="50%">
 <a href="https://github.com/Viraj-web-cyber/instruction-decoder-simulator">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=Viraj-web-cyber&repo=instruction-decoder-simulator&theme=tokyonight&hide_border=true" width="48%"/>
+<img src="YOUR_DECODER_PROJECT_IMAGE_URL" width="100%">
 </a>
 
-</div>
+<h3>💻 Instruction Decoder</h3>
 
-### 📡 Wireless Incident Detection and Classification Terminal
+<p>Computer architecture simulation implementing instruction decoding and control signal generation, with test cases and performance analysis.</p>
 
-ESP32-S3 based wireless security incident detection and classification system with timestamped evidence logging and integrity verification.
+<p>
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square">
+<img src="https://img.shields.io/badge/Architecture-8B5CF6?style=flat-square">
+<img src="https://img.shields.io/badge/Simulation-purple?style=flat-square">
+</p>
 
-`ESP32-S3` `C++` `Python` `SHA-256` `IoT Security`
-
-### 💻 Instruction Decoder and Control Signal Generator
-
-Computer architecture simulation project focused on instruction decoding and control signal generation, with test cases and performance analysis.
-
-`Python` `Computer Architecture` `Logic Design`
-
----
+<a href="https://github.com/Viraj-web-cyber/instruction-decoder-simulator">View Repository ↗</a>
+</td>
+</tr>
+</table>
 
 ## 📊 GitHub Analytics
 
