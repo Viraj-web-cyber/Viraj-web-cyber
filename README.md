@@ -89,12 +89,6 @@ A web-based attendance calculator for tracking attendance percentages and calcul
   <img src="https://streak-stats.demolab.com?user=Viraj-web-cyber&theme=tokyonight&hide_border=true" />
 </p>
 
-## 🔥 Contribution Streak
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=Viraj-web-cyber&theme=tokyonight&hide_border=true" />
-</p>
-
 
 ## 🤝 Connect With Me
 
