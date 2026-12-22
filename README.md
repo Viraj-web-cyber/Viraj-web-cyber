@@ -1,14 +1,14 @@
-# 👨‍💻 VIRAJ J MADIVAL
 
-### Digital Forensics | Cybersecurity | Information Security
+<div align="center">
 
-<p align="center">
-  <img src="YOUR_BANNER_IMAGE_URL" width="100%" />
-</p>
+<img src="https://capsule-render.vercel.app/api?type=venom&height=220&color=0:12002F,50:5425A5,100:12002F&text=VIRAJ%20J%20MADIVAL&fontSize=45&fontColor=FFFFFF&animation=fadeIn&fontAlignY=45&desc=Digital%20Forensics%20%7C%20Cybersecurity&descAlignY=65&descSize=16" width="100%"/>
 
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=20&duration=3000&pause=1000&color=A970FF&center=true&vCenter=true&width=600&lines=Digital+Forensics+Enthusiast;Cybersecurity+Learner;Exploring+Network+Security;Building+Practical+Security+Projects" />
-</p>
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=17&duration=3000&pause=900&color=B794F6&center=true&vCenter=true&width=650&lines=Digital+Forensics+Enthusiast;Cybersecurity+%26+Information+Security;Exploring+Network+%26+Mobile+Forensics;Building+Practical+Security+Projects" />
+
+[![GitHub](https://img.shields.io/badge/GitHub-Viraj--web--cyber-181717?style=for-the-badge&logo=github)](https://github.com/Viraj-web-cyber)
+[![Repositories](https://img.shields.io/badge/Focus-Digital%20Forensics-8B5CF6?style=for-the-badge)](https://github.com/Viraj-web-cyber?tab=repositories)
+
+</div>
 
 ---
 
@@ -16,86 +16,105 @@
 
 Hello! I'm **Viraj J Madival**, an M.Sc. Digital Forensics and Information Security student at Jain University.
 
-I'm interested in understanding how systems work, investigating digital evidence, identifying security vulnerabilities, and building practical security solutions.
+I'm passionate about understanding how systems work, investigating digital evidence, exploring cybersecurity and building practical technical solutions.
 
 - 🎓 M.Sc. Digital Forensics & Information Security
-- 🔐 Interested in Cybersecurity and Digital Forensics
-- 🌐 Exploring Network and Mobile Forensics
-- 🛠️ Building practical security and IoT projects
-- 🎯 Working towards a career in Information Security
+- 🔐 Cybersecurity and Digital Forensics
+- 🌐 Network and Mobile Forensics
+- 📡 IoT and Wireless Security
+- 🎯 Aspiring Information Security Professional
 
 ---
 
-## ⚡ Technical Stack
+## ⚡ Tech Stack
+
+<div align="center">
 
 ### Programming Languages
-Python · Java · SQL · HTML · CSS
 
-### Cybersecurity & Forensics
-Kali Linux · Wireshark · FTK Imager · ADB
+<img src="https://skillicons.dev/icons?i=python,java,cpp,html,css,mysql&theme=dark" />
 
-### Development Tools
-Git · GitHub · VS Code · Arduino IDE
+### Tools & Platforms
 
-### Areas of Interest
-- Digital Forensics & Incident Response
-- Network Security
-- Mobile Device Forensics
-- IoT Security
-- Penetration Testing
-- 5G & Telecommunications Security
+<img src="https://skillicons.dev/icons?i=linux,kali,git,github,vscode,arduino&theme=dark" />
+
+</div>
+
+### 🔬 Technical Interests
+
+| Domain | Focus |
+|---|---|
+| Digital Forensics | Evidence acquisition and analysis |
+| Network Security | Network traffic and protocol analysis |
+| Mobile Forensics | Android and mobile device investigation |
+| IoT Security | Wireless incident detection |
+| Cybersecurity | Security assessment and penetration testing |
+| Telecommunications | 5G and mobile network security |
 
 ---
 
 ## 🚀 Featured Projects
 
-### 01. Wireless Incident Detection and Classification Terminal
-ESP32-S3 based project for detecting and classifying predefined wireless security events, with timestamped evidence and integrity verification.
+<div align="center">
 
-**Technologies:** ESP32-S3 · Python · Arduino IDE · SHA-256
+<a href="https://github.com/Viraj-web-cyber/wireless-incident-terminal">
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=Viraj-web-cyber&repo=wireless-incident-terminal&theme=tokyonight&hide_border=true" width="48%"/>
+</a>
+<a href="https://github.com/Viraj-web-cyber/instruction-decoder-simulator">
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=Viraj-web-cyber&repo=instruction-decoder-simulator&theme=tokyonight&hide_border=true" width="48%"/>
+</a>
 
-### 02. Instruction Decoder and Control Signal Generator
-A computer architecture simulation project implementing instruction decoding and control signal generation.
+</div>
 
-**Technologies:** Python · Computer Architecture · Logic Design
+### 📡 Wireless Incident Detection and Classification Terminal
 
-### 03. Attendance Calculator
-A web-based attendance calculator for tracking attendance percentages and calculating required classes.
+ESP32-S3 based wireless security incident detection and classification system with timestamped evidence logging and integrity verification.
 
-**Technologies:** HTML · CSS · JavaScript
+`ESP32-S3` `C++` `Python` `SHA-256` `IoT Security`
+
+### 💻 Instruction Decoder and Control Signal Generator
+
+Computer architecture simulation project focused on instruction decoding and control signal generation, with test cases and performance analysis.
+
+`Python` `Computer Architecture` `Logic Design`
 
 ---
 
-## 📚 Currently Learning
+## 📊 GitHub Analytics
+
+<div align="center">
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Viraj-web-cyber&layout=compact&theme=tokyonight&hide_border=true" height="160"/>
+
+<img src="https://streak-stats.demolab.com?user=Viraj-web-cyber&theme=tokyonight&hide_border=true" height="160"/>
+
+</div>
+
+---
+
+## 📚 Currently Exploring
 
 - Advanced Digital Forensics
-- Ethical Hacking & Penetration Testing
+- Penetration Testing
 - Network Protocol Analysis
-- Linux Administration
-- IoT and Wireless Security
+- Linux and Security Administration
+- Wireless and IoT Security
 - Python for Security Automation
 
 ---
 
-## 📊 GitHub Statistics
+<div align="center">
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Viraj-web-cyber&layout=compact&theme=tokyonight&hide_border=true" />
-</p>
+### 🤝 Let's Connect
 
-## 🔥 Contribution Streak
+<a href="https://github.com/Viraj-web-cyber">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=Viraj-web-cyber&theme=tokyonight&hide_border=true" />
-</p>
+<br/><br/>
 
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:12002F,100:5425A5&height=100&section=footer"/>
 
-## 🤝 Connect With Me
+**"Learn. Investigate. Build. Secure."**
 
-[LinkedIn](https://www.linkedin.com/in/viraj-madival-134847417/?lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base_contact_details%3B0cj21gN6RWe7%2F6NfG9hnYg%3D%3D) · [GitHub](https://github.com/Viraj-web-cyber)
-
----
-
-<p align="center">
-  <i>"Learn. Investigate. Build. Secure."</i>
-</p>
+</div>
