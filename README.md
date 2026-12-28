@@ -1,21 +1,18 @@
-&#x20;\<div align="center">
 
-\<img src="./assets/main-banner.png" width="100%" alt="Viraj J Madival - Cybersecurity and Digital Forensics"/>
+<div align="center">
 
-\<h2>Hi 👋, I'm Viraj J Madival\</h2>
+<img src="https://capsule-render.vercel.app/api?type=venom&height=220&color=0:12002F,50:5425A5,100:12002F&text=VIRAJ%20J%20MADIVAL&fontSize=45&fontColor=FFFFFF&animation=fadeIn&fontAlignY=45&desc=Digital%20Forensics%20%7C%20Cybersecurity&descAlignY=65&descSize=16" width="100%"/>
 
-\<h3>Digital Forensics | Cybersecurity | Information Security\</h3>
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=17&duration=3000&pause=900&color=B794F6&center=true&vCenter=true&width=650&lines=Digital+Forensics+Enthusiast;Cybersecurity+%26+Information+Security;Exploring+Network+%26+Mobile+Forensics;Building+Practical+Security+Projects" />
 
-\<img src="[https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=17&duration=3000&pause=900&color=FFFFFF&center=true&vCenter=true&width=650&lines=Digital+Forensics+Enthusiast;Cybersecurity+%26+Information+Security;Exploring+Network+%26+Mobile+Forensics;Building+Practical+Security+Projects](https://readme-typing-svg.herokuapp.com?font=Fira+Code\&size=17\&duration=3000\&pause=900\&color=FFFFFF\&center=true\&vCenter=true\&width=650\&lines=Digital+Forensics+Enthusiast;Cybersecurity+%26+Information+Security;Exploring+Network+%26+Mobile+Forensics;Building+Practical+Security+Projects)" />
+[![GitHub](https://img.shields.io/badge/GitHub-Viraj--web--cyber-181717?style=for-the-badge&logo=github)](https://github.com/Viraj-web-cyber)
+[![Repositories](https://img.shields.io/badge/Focus-Digital%20Forensics-8B5CF6?style=for-the-badge)](https://github.com/Viraj-web-cyber?tab=repositories)
 
-\
-
-
-\</div>
+</div>
 
 ---
 
-## 🚀 About Me
+## 🌌 About Me
 
 Hello! I'm **Viraj J Madival**, an M.Sc. Digital Forensics and Information Security student at Jain University.
 
@@ -31,74 +28,83 @@ I'm passionate about understanding how systems work, investigating digital evide
 
 ## ⚡ Tech Stack
 
-\<div align="center">
+<div align="center">
 
 ### Programming Languages
 
-\<img src="[https://skillicons.dev/icons?i=python,java,cpp,html,css,mysql&theme=dark](https://skillicons.dev/icons?i=python,java,cpp,html,css,mysql\&theme=dark)" />
+<img src="https://skillicons.dev/icons?i=python,java,cpp,html,css,mysql&theme=dark" />
 
 ### Tools & Platforms
 
-\<img src="[https://skillicons.dev/icons?i=linux,kali,git,github,vscode,arduino&theme=dark](https://skillicons.dev/icons?i=linux,kali,git,github,vscode,arduino\&theme=dark)" />
+<img src="https://skillicons.dev/icons?i=linux,kali,git,github,vscode,arduino&theme=dark" />
 
-\</div>
+</div>
 
 ### 🔬 Technical Interests
 
-| Domain             | Focus                                       |
-| ------------------ | ------------------------------------------- |
-| Digital Forensics  | Evidence acquisition and analysis           |
-| Network Security   | Network traffic and protocol analysis       |
-| Mobile Forensics   | Android and mobile device investigation     |
-| IoT Security       | Wireless incident detection                 |
-| Cybersecurity      | Security assessment and penetration testing |
-| Telecommunications | 5G and mobile network security              |
+| Domain | Focus |
+|---|---|
+| Digital Forensics | Evidence acquisition and analysis |
+| Network Security | Network traffic and protocol analysis |
+| Mobile Forensics | Android and mobile device investigation |
+| IoT Security | Wireless incident detection |
+| Cybersecurity | Security assessment and penetration testing |
+| Telecommunications | 5G and mobile network security |
 
 ---
 
-## 🚀 Featured Projects
 
-\<table> \<tr> \<td width="50%" valign="top">
+<h2>🚀 Featured Projects</h2>
 
-\<h3>📡 Wireless Incident Terminal\</h3>
+<table>
+<tr>
+<td width="50%">
+<a href="https://github.com/Viraj-web-cyber/wireless-incident-terminal">
+<img src="YOUR_WIRELESS_PROJECT_IMAGE_URL" width="100%">
+</a>
 
-Wireless security incident detection and classification using ESP32-S3, with timestamped forensic evidence and SHA-256 integrity verification.
+<h3>📡 Wireless Incident Terminal</h3>
 
-**Technologies**
+<p>Wireless security incident detection and classification using ESP32-S3, with timestamped forensic evidence and SHA-256 integrity verification.</p>
 
-`ESP32-S3` `C++` `Python` `SHA-256`
+<p>
+<img src="https://img.shields.io/badge/ESP32--S3-8B5CF6?style=flat-square">
+<img src="https://img.shields.io/badge/C++-blue?style=flat-square">
+<img src="https://img.shields.io/badge/IoT_Security-purple?style=flat-square">
+</p>
 
-\<a href="[https://github.com/Viraj-web-cyber/wireless-incident-terminal](https://github.com/Viraj-web-cyber/wireless-incident-terminal)">View Repository ↗\</a>
+<a href="https://github.com/Viraj-web-cyber/wireless-incident-terminal">View Repository ↗</a>
+</td>
 
-\</td> \<td width="50%" valign="top">
+<td width="50%">
+<a href="https://github.com/Viraj-web-cyber/instruction-decoder-simulator">
+<img src="YOUR_DECODER_PROJECT_IMAGE_URL" width="100%">
+</a>
 
-\<h3>💻 Instruction Decoder\</h3>
+<h3>💻 Instruction Decoder</h3>
 
-Computer architecture simulation implementing instruction decoding and control signal generation, with test cases and performance analysis.
+<p>Computer architecture simulation implementing instruction decoding and control signal generation, with test cases and performance analysis.</p>
 
-**Technologies**
+<p>
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square">
+<img src="https://img.shields.io/badge/Architecture-8B5CF6?style=flat-square">
+<img src="https://img.shields.io/badge/Simulation-purple?style=flat-square">
+</p>
 
-`Python` `Computer Architecture` `Logic Design`
-
-\<a href="[https://github.com/Viraj-web-cyber/instruction-decoder-simulator](https://github.com/Viraj-web-cyber/instruction-decoder-simulator)">View Repository ↗\</a>
-
-\</td>
-\</tr>
-\</table>
-
----
+<a href="https://github.com/Viraj-web-cyber/instruction-decoder-simulator">View Repository ↗</a>
+</td>
+</tr>
+</table>
 
 ## 📊 GitHub Analytics
 
-\<div align="center">
+<div align="center">
 
-\<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Viraj-web-cyber&layout=compact&theme=dark&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=Viraj-web-cyber\&layout=compact\&theme=dark\&hide_border=true)" height="160"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Viraj-web-cyber&layout=compact&theme=tokyonight&hide_border=true" height="160"/>
 
-\<br/>
+<img src="https://streak-stats.demolab.com?user=Viraj-web-cyber&theme=tokyonight&hide_border=true" height="160"/>
 
-\<img src="[https://streak-stats.demolab.com?user=Viraj-web-cyber&theme=dark&hide_border=true](https://streak-stats.demolab.com?user=Viraj-web-cyber\&theme=dark\&hide_border=true)" />
-
-\</div>
+</div>
 
 ---
 
@@ -113,24 +119,18 @@ Computer architecture simulation implementing instruction decoding and control s
 
 ---
 
-## 🤝 Let's Connect
+<div align="center">
 
-\<div align="center">
+### 🤝 Let's Connect
 
-\<a href="[https://github.com/Viraj-web-cyber](https://github.com/Viraj-web-cyber)">
-\<img src="[https://img.shields.io/badge/GitHub-181818?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181818?style=for-the-badge\&logo=github\&logoColor=white)"/>
-\</a>
+<a href="https://github.com/Viraj-web-cyber">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
 
-\<!-- Add your LinkedIn URL when ready -->
+<br/><br/>
 
-\<a href="YOUR-LINKEDIN-URL"> \<img src="[https://img.shields.io/badge/LinkedIn-181818?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-181818?style=for-the-badge\&logo=linkedin\&logoColor=white)"/> \</a>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:12002F,100:5425A5&height=100&section=footer"/>
 
-\<br/>\<br/>
+**"Learn. Investigate. Build. Secure."**
 
-\<i>"Learn. Investigate. Build. Secure."\</i>
-
-\<br/>\<br/>
-
-\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:000000,100:555555&height=100&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:000000,100:555555\&height=100\&section=footer)"/>
-
-\</div>
+</div>
