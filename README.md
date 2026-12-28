@@ -1,7 +1,14 @@
 
-<p align="center">
-  <img src="./assets/main-banner.png" width="100%" alt="Viraj - Cybersecurity and Digital Forensics"/>
-</p>
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=venom&height=220&color=0:12002F,50:5425A5,100:12002F&text=VIRAJ%20J%20MADIVAL&fontSize=45&fontColor=FFFFFF&animation=fadeIn&fontAlignY=45&desc=Digital%20Forensics%20%7C%20Cybersecurity&descAlignY=65&descSize=16" width="100%"/>
+
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=17&duration=3000&pause=900&color=B794F6&center=true&vCenter=true&width=650&lines=Digital+Forensics+Enthusiast;Cybersecurity+%26+Information+Security;Exploring+Network+%26+Mobile+Forensics;Building+Practical+Security+Projects" />
+
+[![GitHub](https://img.shields.io/badge/GitHub-Viraj--web--cyber-181717?style=for-the-badge&logo=github)](https://github.com/Viraj-web-cyber)
+[![Repositories](https://img.shields.io/badge/Focus-Digital%20Forensics-8B5CF6?style=for-the-badge)](https://github.com/Viraj-web-cyber?tab=repositories)
+
+</div>
 
 ---
 
